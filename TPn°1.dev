@@ -1,0 +1,11 @@
+#include<stdio.h>
+int main(){
+	int i, somme = 0, tab[0];
+	for (i=0;i<=4;i++){
+		scanf("%d", &tab[i]);
+	}
+	for (i=0;i<=4;i++){
+		somme+=tabd[i];
+	}
+	printf("La somme obtenue est : %d\t", somme);
+}
